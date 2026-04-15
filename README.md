@@ -17,7 +17,7 @@
 ## 🇹🇷 Türkçe - Proje Detayları
 
 ### 🧑‍💻 Geliştirici Hakkında
-Merhaba! Ben **Anıl (AniLLL3734)**. Lise 12. sınıf öğrencisiyim ve yazılım dünyasına olan tutkumla kendimi sürekli geliştirmeye odaklanmış bir stajyer adayıyım. Bu projeyi, teknik yeteneklerimi ve algoritma mantığımı sergilemek amacıyla, yazılım stajı başvurum için hazırladığım portfolyomun bir parçası olarak geliştirdim. Öğrenmeye olan azmim ve problem çözme tutkumla, profesyonel bir ekipte değer yaratmaya hazırım.
+Merhaba! Ben **Anıl (AniLLL3734)**. Lise 11. sınıf öğrencisiyim ve yazılım dünyasına olan tutkumla kendimi sürekli geliştirmeye odaklanmış bir stajyer adayıyım. Bu projeyi, teknik yeteneklerimi ve algoritma mantığımı sergilemek amacıyla, yazılım stajı başvurum için hazırladığım portfolyomun bir parçası olarak geliştirdim. Öğrenmeye olan azmim ve problem çözme tutkumla, profesyonel bir ekipte değer yaratmaya hazırım.
 
 ### 🎮 Proje Özeti: Sonsuz Şerit
 **Sonsuz Şerit**, endüstriyel bir temada geçen, yüksek hızlı bir refleks ve dikkat oyunudur. Oyuncular, hızla akan üç şeritli bir yolda engellerden kaçarak en yüksek scora ulaşmaya çalışır. minimalist tasarımı ve akıcı mekanikleriyle modern bir arcade deneyimi sunar.
@@ -41,7 +41,7 @@ Merhaba! Ben **Anıl (AniLLL3734)**. Lise 12. sınıf öğrencisiyim ve yazılı
 ## 🇺🇸 English - Project Details
 
 ### 🧑‍💻 About the Developer
-Hello! I'm **Anıl (AniLLL3734)**, a 12th-grade high school student and an aspiring software intern dedicated to continuous learning and growth in the tech world. I developed this project as part of my portfolio for internship applications to demonstrate my technical skills and algorithmic thinking.
+Hello! I'm **Anıl (AniLLL3734)**, a 11th-grade high school student and an aspiring software intern dedicated to continuous learning and growth in the tech world. I developed this project as part of my portfolio for internship applications to demonstrate my technical skills and algorithmic thinking.
 
 ### 🎮 Project Summary: Infinite Lane
 **Infinite Lane** is a high-speed reflex game set in an industrial cyberpunk environment. Players dodge obstacles on a three-lane highway, trying to achieve the highest possible score.
